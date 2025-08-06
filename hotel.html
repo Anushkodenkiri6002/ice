@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Ice Cream Order Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 20px;
+            background-color:#ccc;
+        }
+        .container {
+            display: flex;
+            border: 2px solid #000;
+            padding: 20px;
+        }
+        .left, .right {
+            margin: 10px;
+            padding: 10px;
+            border: 1px solid #130f0f;
+        }
+        .left img {
+            width: 300px;
+            height: auto;
+        }
+        .right input, .right button {
+            display: block;
+            width: 100%;
+            margin: 10px 0;
+            padding: 10px;
+        }
+        .right {
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid #130f0f;
+    width: 350px; /* Add this line */
+    box-sizing: border-box;
+}
+.right input, .right button {
+    display: block;
+    width: 90%; /* Change from 100% to 90% */
+    margin: 10px 0;
+    padding: 10px;
+}
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Left side with image -->
+        <div class="left">
+            <img id="preview" src="https://tse4.mm.bing.net/th/id/OIP.ZysvxH_f022B3eazSpah_AHaKe?pid=Api&P=0&h=180" alt="Ice Cream">
+        </div>
+
+        <!-- Right side with form -->
+        <div class="right">
+            <center
+>           <img src="https://tse2.mm.bing.net/th/id/OIP.gfw3cHv8TQseiA6C4RjV8AHaEB?pid=Api&P=0&h=180" width="150px" height="100px" >
+</center> 
+            <h2>Order Ice Cream</h2>
+            <input type="file" id="imgInput" accept="image/*" />
+            <input type="text" id="name" placeholder="Name" />
+            <input type="tel" id="phone" placeholder="Phone number" />
+            <input type="text" id="icecream" placeholder="Ice cream name" />
+            <input type="number" id="quantity" placeholder="Quantity" min="1" />
+            <button onclick="placeOrder()">ORDER</button>
+        </div>
+    </div>
+
+    
+    <script>
+      function placeOrder(){
+ alert("order placed!");
+
+      }
+          
+        </script>
+
+
+</body>
+</html>
